@@ -1,0 +1,15 @@
+# Compiled C++ files
+*.exe
+*.out
+*.o
+*.obj
+
+# Competitive Programming Helper
+.cph/
+*.prob
+
+# VS Code settings
+.vscode/
+
+# Debug files
+*.pdb
