@@ -22,7 +22,28 @@ using namespace std;
 */
 
 void solve(){
-    
+    int n;
+    cin >> n;
+    vector<int> v(n);
+    for(int i = 0; i < n; i++){
+        cin >> v[i];
+    }
+    // 0 for even and 1 for odd
+    int parity = v[0]%2;
+    int result = 0;
+    int count = 0;
+    for(int i = 0; i < n; i++){
+        if(v[i]%2 == parity){
+            count ++;
+        }
+        else{
+            result+= count-1;
+            count = 1;
+            parity = v[i] % 2;
+        }
+    }
+    result += count-1;
+    cout << result << endl;
 }
 
 int32_t main(){
